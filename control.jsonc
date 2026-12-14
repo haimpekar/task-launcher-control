@@ -62,7 +62,7 @@
     },
     {
       "name": "GitHub Actions Monitor",
-      "prompt": "Read and execute the instructions at haimpekar/LLM/products/github-tools/GitHub-Actions-Monitor/RUN.md in my connected private GitHub repository; publish only the private monitoring reports permitted there, then report the results in this chat.",
+      "prompt": "Read haimpekar/LLM/AGENTS.md and products/github-tools/GitHub-Maintenance/RUN.md on main in my connected private GitHub repository; execute Actions monitoring only, following ACTIONS_MONITOR_RUN.md. Publish only authorized private monitoring reports and required dashboard projections, then report results in this chat.",
       "enabled": true,
       "autoClose": true,
       "effort": "high",
